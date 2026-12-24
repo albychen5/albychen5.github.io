@@ -149,7 +149,7 @@ export function SakeGrid() {
           s.prefecture,
           s.region,
           s.sakeType,
-          s.dateDrank,
+          ...s.drinkDates.map((d) => d.label),
           s.rice,
           ...s.flavorTags,
         ]
@@ -404,7 +404,7 @@ function BottleCard({
             </p>
             <div className="mt-0.5 flex items-baseline justify-between gap-2 text-[11.5px] text-white/85 font-light drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
               <span className="truncate">{sake.producer}</span>
-              <span className="shrink-0">{sake.dateDrank}</span>
+              <span className="shrink-0">{sake.drinkDates[sake.drinkDates.length - 1].label}</span>
             </div>
           </div>
         </div>
@@ -416,7 +416,7 @@ function BottleCard({
         </p>
         <div className="mt-0.5 flex items-baseline justify-between gap-1 text-[11px] font-light text-[#6b7178]">
           <span className="truncate">{sake.producer}</span>
-          <span className="shrink-0">{sake.dateDrank}</span>
+          <span className="shrink-0">{sake.drinkDates[sake.drinkDates.length - 1].label}</span>
         </div>
       </div>
     </Link>

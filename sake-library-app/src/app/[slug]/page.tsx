@@ -126,10 +126,10 @@ export default async function SakeDetailPage({
 
               <div>
                 <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
-                  Drink Date
+                  {sake.drinkDates.length > 1 ? "Drink Dates" : "Drink Date"}
                 </dt>
                 <dd className="mt-1 text-[13px] font-normal text-[#26292b]">
-                  {sake.dateDrank}
+                  {sake.drinkDates.map((d) => d.label).join(", ")}
                 </dd>
               </div>
 

@@ -1,3 +1,8 @@
+export interface DrinkDate {
+  label: string;
+  date: string;
+}
+
 export interface SakeEntry {
   slug: string;
   name: string;
@@ -7,8 +12,7 @@ export interface SakeEntry {
   prefecture: string;
   region: string;
   sakeType: string;
-  dateDrank: string;
-  dateSort: string;
+  drinkDates: DrinkDate[];
   image: string;
   rice: string;
   polishingRatio: string;
@@ -28,8 +32,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Niigata",
     "region": "Chubu",
     "sakeType": "Junmai",
-    "dateDrank": "Nov 2025",
-    "dateSort": "2025-11-21",
+    "drinkDates": [
+      {
+        "label": "Nov 2025",
+        "date": "2025-11-21"
+      }
+    ],
     "image": "/sake-library/bottles/abe-black-junmai.jpg",
     "rice": "Niigata-grown Sake Rice",
     "polishingRatio": "60%",
@@ -52,8 +60,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Niigata",
     "region": "Chubu",
     "sakeType": "Junmai",
-    "dateDrank": "Sep 2025",
-    "dateSort": "2025-09-05",
+    "drinkDates": [
+      {
+        "label": "Sep 2025",
+        "date": "2025-09-05"
+      }
+    ],
     "image": "/sake-library/bottles/abe-natsuzake-2025.jpg",
     "rice": "Niigata Sake Rice (Tank #2)",
     "polishingRatio": "60%",
@@ -76,8 +88,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Iwate",
     "region": "Tohoku",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-08",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-08"
+      }
+    ],
     "image": "/sake-library/bottles/akabu-genten-kaiki.jpg",
     "rice": "Iwate Yuinochi / Ginotome",
     "polishingRatio": "50%",
@@ -100,8 +116,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Iwate",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "May 2026",
-    "dateSort": "2026-05-29",
+    "drinkDates": [
+      {
+        "label": "May 2026",
+        "date": "2026-05-29"
+      }
+    ],
     "image": "/sake-library/bottles/akabu-junmai-daiginjo.jpg",
     "rice": "Iwate Yuinochi",
     "polishingRatio": "40%",
@@ -124,8 +144,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Iwate",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-24",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-24"
+      }
+    ],
     "image": "/sake-library/bottles/akabu-nakatsuka-junmai-daiginjo.jpg",
     "rice": "Iwate Yuinochi",
     "polishingRatio": "45%",
@@ -148,8 +172,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Kijoshu",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-28",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-28"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-akane-kujaku-2024.jpg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "60%",
@@ -172,8 +200,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-28",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-28"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-colors-cosmos-2024.jpg",
     "rice": "Kairyo Shinko (改良信交)",
     "polishingRatio": "55%",
@@ -196,8 +228,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-28",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-28"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-colors-earth-2024.jpg",
     "rice": "Kame no O (亀の尾)",
     "polishingRatio": "50%",
@@ -220,8 +256,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Apr 2026",
-    "dateSort": "2026-04-23",
+    "drinkDates": [
+      {
+        "label": "Apr 2026",
+        "date": "2026-04-23"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-colors-ecru-2023.jpg",
     "rice": "Rikuu 132 (陸羽一三二號)",
     "polishingRatio": "55%",
@@ -244,8 +284,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Sep 2025",
-    "dateSort": "2025-09-05",
+    "drinkDates": [
+      {
+        "label": "Sep 2025",
+        "date": "2025-09-05"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-colors-ecru-2024.jpg",
     "rice": "Rikuu 132 (陸羽一三二號)",
     "polishingRatio": "55%",
@@ -268,8 +312,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-10",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-10"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-colors-tangerine.jpg",
     "rice": "Gin no Sei (銀の精)",
     "polishingRatio": "50%",
@@ -292,8 +340,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Sep 2025",
-    "dateSort": "2025-09-05",
+    "drinkDates": [
+      {
+        "label": "Sep 2025",
+        "date": "2025-09-05"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-colors-viridian-2024.jpg",
     "rice": "Misato Nishiki (美郷錦)",
     "polishingRatio": "50%",
@@ -316,8 +368,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-23",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-23"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-viridian-imadeya-2021.jpg",
     "rice": "Misato Nishiki",
     "polishingRatio": "50%",
@@ -340,8 +396,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Kijoshu",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-28",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-28"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-gennotori-2024.jpg",
     "rice": "Unpolished Akita Brown Rice (玄米)",
     "polishingRatio": "Unpolished Mash",
@@ -364,8 +424,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Sparkling",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-27",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-27"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-hinokotori-spark-2024.jpg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "60%",
@@ -388,8 +452,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Kijoshu",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-hinotori-oak-tachibana.jpg",
     "rice": "Miyama Nishiki",
     "polishingRatio": "60%",
@@ -412,8 +480,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Kijoshu",
-    "dateDrank": "Sep 2025",
-    "dateSort": "2025-09-05",
+    "drinkDates": [
+      {
+        "label": "Sep 2025",
+        "date": "2025-09-05"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-karura-2024.jpg",
     "rice": "Akita Sake Rice (Rhizopus Mold)",
     "polishingRatio": "60%",
@@ -436,8 +508,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Kijoshu",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-28",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-28"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-murasaki-yatagarasu-eureka.jpg",
     "rice": "Purple-Black Rice",
     "polishingRatio": "Fukurozuri Drip-Pressed",
@@ -460,8 +536,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-nirugame-tachibana.jpg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "88%",
@@ -484,8 +564,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-no6-a-type-2025.jpg",
     "rice": "Kairyo Shinko",
     "polishingRatio": "55%",
@@ -508,8 +592,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-28",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-28"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-no6-s-type-2024.jpg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "45%",
@@ -532,8 +620,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-no6-x-type-2024.jpg",
     "rice": "Akita-grown Sake Rice",
     "polishingRatio": "35%",
@@ -556,8 +648,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-10",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-10"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-no6-x-type-2025.jpg",
     "rice": "Akita-grown Sake Rice",
     "polishingRatio": "35%",
@@ -580,8 +676,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Sparkling",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-amagaeru-spark.jpg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "60%",
@@ -604,8 +704,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-10",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-10"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-amaneko-2025.jpg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "60%",
@@ -628,8 +732,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Sparkling",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-amaneko-spark.jpg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "60%",
@@ -652,8 +760,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Kijoshu",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-10",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-10"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-hinotori-2024.jpg",
     "rice": "Miyama Nishiki",
     "polishingRatio": "60%",
@@ -668,6 +780,34 @@ export const SAKES: SakeEntry[] = [
     "pairings": "Yakitori tare skewers, chicken liver, spicy dishes, blue cheese"
   },
   {
+    "slug": "aramasa-hinotori-torishiki-2021",
+    "name": "Aramasa Hinotori × Torishiki (2021)",
+    "japaneseName": "新政 貴醸酒 陽乃鳥 鳥しき × 新政",
+    "producer": "Aramasa Shuzo",
+    "producerJa": "新政酒造",
+    "prefecture": "Akita",
+    "region": "Tohoku",
+    "sakeType": "Kijoshu",
+    "drinkDates": [
+      {
+        "label": "Dec 2026",
+        "date": "2026-12-24"
+      }
+    ],
+    "image": "/sake-library/bottles/aramasa-hinotori-torishiki-2021.png",
+    "rice": "Akita-grown Rice",
+    "polishingRatio": "45% / 55%",
+    "abv": "12%",
+    "flavorTags": [
+      "Torishiki Collaboration",
+      "Bottle-Fermented Sparkle",
+      "Cedar Nuance",
+      "Medium Sweet"
+    ],
+    "description": "A special edition of Hinotori brewed for Torishiki, the Meguro yakitori institution, and built as a pairing sake for the counter. Aramasa rebuilt the rich, sweet kijoshu around bottle secondary fermentation, trapping fine yeast-derived CO2 and disgorging the lees away for a clear, crisp sparkle that cuts through the kijoshu sweetness, while a portion rested in wooden barrels adds a gentle cedar nuance over the honeyed fruit.",
+    "pairings": "Yakitori with tare or shio, grilled chicken, Japanese cuisine"
+  },
+  {
     "slug": "aramasa-nirugame-80",
     "name": "Aramasa Private Lab Nirugame 80",
     "japaneseName": "新政 涅槃龜 ニルガメ 80",
@@ -676,8 +816,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-nirugame-80.jpg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "80%",
@@ -700,8 +844,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-10",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-10"
+      }
+    ],
     "image": "/sake-library/bottles/aramasa-akita-sake-komachi.jpg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "55%",
@@ -724,8 +872,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Nagasaki",
     "region": "Kyushu",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-23",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-23"
+      }
+    ],
     "image": "/sake-library/bottles/fukuumi-yamadanishiki-hiire.jpg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "Unclassified",
@@ -748,8 +900,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Chiba",
     "region": "Kanto",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Apr 2026",
-    "dateSort": "2026-04-04",
+    "drinkDates": [
+      {
+        "label": "Apr 2026",
+        "date": "2026-04-04"
+      }
+    ],
     "image": "/sake-library/bottles/kangiku-ruri-lapis-lazuli.jpg",
     "rice": "Chiba Gohyakumangoku",
     "polishingRatio": "50%",
@@ -772,8 +928,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Akita",
     "region": "Tohoku",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/harukasumi-chestnut-red.jpg",
     "rice": "Misato Nishiki",
     "polishingRatio": "55%",
@@ -796,8 +956,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Miyagi",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-23",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-23"
+      }
+    ],
     "image": "/sake-library/bottles/hidakami-nakadori-hyotan.jpg",
     "rice": "Hyogo Yamada Nishiki",
     "polishingRatio": "40%",
@@ -820,8 +984,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Nagasaki",
     "region": "Kyushu",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-24",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-24"
+      }
+    ],
     "image": "/sake-library/bottles/hiran-hatena-2025.jpg",
     "rice": "Undisclosed Mystery Spec",
     "polishingRatio": "Undisclosed",
@@ -844,8 +1012,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Tochigi",
     "region": "Kanto",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/hououbiden-nikko-kimoto.jpg",
     "rice": "Nikko Yumesasara",
     "polishingRatio": "55%",
@@ -868,8 +1040,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Aichi",
     "region": "Chubu",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Nov 2025",
-    "dateSort": "2025-11-07",
+    "drinkDates": [
+      {
+        "label": "Nov 2025",
+        "date": "2025-11-07"
+      }
+    ],
     "image": "/sake-library/bottles/houraisen-ku.jpg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "40%",
@@ -892,8 +1068,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Niigata",
     "region": "Chubu",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-26",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-26"
+      }
+    ],
     "image": "/sake-library/bottles/imayotsukasa-junmai-ginjo-aki.jpg",
     "rice": "Niigata Gohyakumangoku",
     "polishingRatio": "55%",
@@ -916,8 +1096,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-24",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-24"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-hakutsuru-nishiki-hiire.jpg",
     "rice": "Hakutsuru Nishiki",
     "polishingRatio": "45%",
@@ -940,8 +1124,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "May 2025",
-    "dateSort": "2025-05-26",
+    "drinkDates": [
+      {
+        "label": "May 2025",
+        "date": "2025-05-26"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-nabari-junmai-daiginjo.jpg",
     "rice": "Nabari-grown Yamada Nishiki",
     "polishingRatio": "40%",
@@ -964,8 +1152,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-09",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-09"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-tokuto-omachi.jpg",
     "rice": "Special-Grade Okayama Omachi",
     "polishingRatio": "40%",
@@ -988,8 +1180,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-27",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-27"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-asahi-hiire-2024.jpg",
     "rice": "Okayama Asahi",
     "polishingRatio": "50%",
@@ -1012,8 +1208,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-hattan-nishiki-2025.jpg",
     "rice": "Hiroshima Hattan Nishiki",
     "polishingRatio": "55%",
@@ -1036,8 +1236,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-26",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-26"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-senbon-nishiki-hiire.jpg",
     "rice": "Hiroshima Senbon Nishiki",
     "polishingRatio": "55%",
@@ -1060,8 +1264,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Tokubetsu Junmai",
-    "dateDrank": "Nov 2025",
-    "dateSort": "2025-11-21",
+    "drinkDates": [
+      {
+        "label": "Nov 2025",
+        "date": "2025-11-21"
+      }
+    ],
     "image": "/sake-library/bottles/jikon-tokubetsu-junmai-hiire.jpg",
     "rice": "Gohyakumangoku / Yamada Nishiki",
     "polishingRatio": "60%",
@@ -1084,8 +1292,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Yamagata",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-04",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-04"
+      }
+    ],
     "image": "/sake-library/bottles/juyondai-nakadori-chogoku.jpg",
     "rice": "Hyogo Special-A Yamada Nishiki",
     "polishingRatio": "35%",
@@ -1108,8 +1320,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Yamagata",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Jul 2026",
-    "dateSort": "2026-07-01",
+    "drinkDates": [
+      {
+        "label": "Jul 2026",
+        "date": "2026-07-01"
+      }
+    ],
     "image": "/sake-library/bottles/juyondai-ryu-no-otoshigo-daigokujo.jpg",
     "rice": "Ryu no Otoshigo (龍の落とし子)",
     "polishingRatio": "35%",
@@ -1132,8 +1348,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Niigata",
     "region": "Chubu",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/kakurei-junmai-ginjo-aiyama.jpg",
     "rice": "Aiyama",
     "polishingRatio": "55%",
@@ -1156,8 +1376,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Niigata",
     "region": "Chubu",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/kenshin-junmai-ginjo-yusuzumi.jpg",
     "rice": "Gohyakumangoku / Koshiibuki",
     "polishingRatio": "55%",
@@ -1180,8 +1404,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Fukui",
     "region": "Chubu",
     "sakeType": "Sparkling",
-    "dateDrank": "Sep 2026",
-    "dateSort": "2026-09-24",
+    "drinkDates": [
+      {
+        "label": "Sep 2026",
+        "date": "2026-09-24"
+      }
+    ],
     "image": "/sake-library/bottles/kokuryu-awa-hane.jpg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "50%",
@@ -1204,8 +1432,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Fukui",
     "region": "Chubu",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Sep 2026",
-    "dateSort": "2026-09-24",
+    "drinkDates": [
+      {
+        "label": "Sep 2026",
+        "date": "2026-09-24"
+      }
+    ],
     "image": "/sake-library/bottles/kokuryu-assemblage-ato.jpg",
     "rice": "Hyogo Yamada Nishiki",
     "polishingRatio": "Multi-vintage blend",
@@ -1228,8 +1460,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Aomori",
     "region": "Tohoku",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/mutsu-hassen-hojun-chokara.jpg",
     "rice": "Aomori Hanafubuki / Masshigura",
     "polishingRatio": "60%–65%",
@@ -1252,8 +1488,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Saga",
     "region": "Kyushu",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-08",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-08"
+      }
+    ],
     "image": "/sake-library/bottles/nabeshima-classic-yoshikawa.jpg",
     "rice": "Special-A Yoshikawa Yamada Nishiki",
     "polishingRatio": "40%",
@@ -1276,8 +1516,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Kyoto",
     "region": "Kansai",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-08",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-08"
+      }
+    ],
     "image": "/sake-library/bottles/nichinichi-yamadanishiki.jpg",
     "rice": "Tojo Yoneda Yamada Nishiki",
     "polishingRatio": "Undisclosed",
@@ -1300,8 +1544,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Ishikawa",
     "region": "Chubu",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-23",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-23"
+      }
+    ],
     "image": "/sake-library/bottles/noguchi-naohiko-yamahai-aiyama-2019.jpg",
     "rice": "Hyogo Aiyama",
     "polishingRatio": "55%",
@@ -1324,8 +1572,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Saitama",
     "region": "Kanto",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-26",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-26"
+      }
+    ],
     "image": "/sake-library/bottles/sara-yoi-no-kaze.jpg",
     "rice": "Domestic Sake Rice",
     "polishingRatio": "50%",
@@ -1348,8 +1600,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Hiroshima",
     "region": "Chugoku",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Feb 2025",
-    "dateSort": "2025-02-07",
+    "drinkDates": [
+      {
+        "label": "Feb 2025",
+        "date": "2025-02-07"
+      }
+    ],
     "image": "/sake-library/bottles/seikyo-maboroshi-junmai-ginjo.jpg",
     "rice": "Hattan Nishiki / Yamada Nishiki",
     "polishingRatio": "55%",
@@ -1372,8 +1628,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Tochigi",
     "region": "Kanto",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-09",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-09"
+      }
+    ],
     "image": "/sake-library/bottles/senkin-unkaku.jpg",
     "rice": "Domaine Sakura Yamada Nishiki",
     "polishingRatio": "35%–50% Assemblage",
@@ -1396,8 +1656,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Fukushima",
     "region": "Tohoku",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-26",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-26"
+      }
+    ],
     "image": "/sake-library/bottles/sharaku-junmai-ginjo-sakemirai.jpg",
     "rice": "Sakemirai (酒未来)",
     "polishingRatio": "50%",
@@ -1420,8 +1684,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Yamaguchi",
     "region": "Chugoku",
     "sakeType": "Tokubetsu Junmai",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-26",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-26"
+      }
+    ],
     "image": "/sake-library/bottles/tenbi-tokubetsu-junmai-lite.jpg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "60%",
@@ -1444,8 +1712,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Kagoshima",
     "region": "Kyushu",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-27",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-27"
+      }
+    ],
     "image": "/sake-library/bottles/tenbu-junmai-daiginjo.jpg",
     "rice": "Tojo Shobudani Yamada Nishiki",
     "polishingRatio": "35%",
@@ -1468,8 +1740,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Kumamoto",
     "region": "Kyushu",
     "sakeType": "Junmai",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/ubusuna-koko.jpg",
     "rice": "Heirloom Higo Koko (肥後香子)",
     "polishingRatio": "Unclassified (Natural)",
@@ -1492,8 +1768,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-26",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-26"
+      }
+    ],
     "image": "/sake-library/bottles/zaku-miyabi-no-tomo-nakadori.jpg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "50%",
@@ -1516,8 +1796,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Mie",
     "region": "Kansai",
     "sakeType": "Junmai Ginjo",
-    "dateDrank": "Aug 2026",
-    "dateSort": "2026-08-03",
+    "drinkDates": [
+      {
+        "label": "Aug 2026",
+        "date": "2026-08-03"
+      }
+    ],
     "image": "/sake-library/bottles/zaku-omachi-55-2026.jpg",
     "rice": "Okayama Omachi",
     "polishingRatio": "55%",
@@ -1540,8 +1824,12 @@ export const SAKES: SakeEntry[] = [
     "prefecture": "Miyagi",
     "region": "Tohoku",
     "sakeType": "Junmai Daiginjo",
-    "dateDrank": "Aug 2025",
-    "dateSort": "2025-08-24",
+    "drinkDates": [
+      {
+        "label": "Aug 2025",
+        "date": "2025-08-24"
+      }
+    ],
     "image": "/sake-library/bottles/zankyo-super-7-2024.jpg",
     "rice": "Miyagi Kura no Hana",
     "polishingRatio": "7%",
