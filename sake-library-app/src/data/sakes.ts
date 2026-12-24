@@ -472,6 +472,34 @@ export const SAKES: SakeEntry[] = [
     "pairings": "Foie gras, chicken liver mousse, roasted duck, blue cheese"
   },
   {
+    "slug": "aramasa-hinotori-torishiki-2021",
+    "name": "Aramasa Hinotori × Torishiki (2021)",
+    "japaneseName": "新政 貴醸酒 陽乃鳥 鳥しき × 新政",
+    "producer": "Aramasa Shuzo",
+    "producerJa": "新政酒造",
+    "prefecture": "Akita",
+    "region": "Tohoku",
+    "sakeType": "Kijoshu",
+    "drinkDates": [
+      {
+        "label": "Mar 2024",
+        "date": "2024-03-09"
+      }
+    ],
+    "image": "/sake-library/bottles/aramasa-hinotori-torishiki-2021.svg",
+    "rice": "Akita-grown Rice",
+    "polishingRatio": "45% / 55%",
+    "abv": "12%",
+    "flavorTags": [
+      "Torishiki Collaboration",
+      "Bottle-Fermented Sparkle",
+      "Cedar Nuance",
+      "Medium Sweet"
+    ],
+    "description": "A special edition of Hinotori brewed for Torishiki, the Meguro yakitori institution, and built as a pairing sake for the counter. Aramasa rebuilt the rich, sweet kijoshu around bottle secondary fermentation, trapping fine yeast-derived CO2 and disgorging the lees away for a clear, crisp sparkle that cuts through the kijoshu sweetness, while a portion rested in wooden barrels adds a gentle cedar nuance over the honeyed fruit.",
+    "pairings": "Yakitori with tare or shio, grilled chicken, Japanese cuisine"
+  },
+  {
     "slug": "aramasa-karura-2024",
     "name": "Aramasa Karura (Saikyo Hinotori Zukan)",
     "japaneseName": "新政 迦樓羅 最強陽乃鳥図鑑",
@@ -778,34 +806,6 @@ export const SAKES: SakeEntry[] = [
     ],
     "description": "Named after Osamu Tezuka's Phoenix—symbolizing the 'rebirth' of finished sake added back into the fermenting mash in place of brewing water. Fermented via kimoto in wooden vats with Yeast No. 6, Hinotori pairs lush apricot, mango, and honeyed richness with electric citrus acidity for a shockingly fresh finish.",
     "pairings": "Yakitori tare skewers, chicken liver, spicy dishes, blue cheese"
-  },
-  {
-    "slug": "aramasa-hinotori-torishiki-2021",
-    "name": "Aramasa Hinotori × Torishiki (2021)",
-    "japaneseName": "新政 貴醸酒 陽乃鳥 鳥しき × 新政",
-    "producer": "Aramasa Shuzo",
-    "producerJa": "新政酒造",
-    "prefecture": "Akita",
-    "region": "Tohoku",
-    "sakeType": "Kijoshu",
-    "drinkDates": [
-      {
-        "label": "Dec 2026",
-        "date": "2026-12-24"
-      }
-    ],
-    "image": "/sake-library/bottles/aramasa-hinotori-torishiki-2021.png",
-    "rice": "Akita-grown Rice",
-    "polishingRatio": "45% / 55%",
-    "abv": "12%",
-    "flavorTags": [
-      "Torishiki Collaboration",
-      "Bottle-Fermented Sparkle",
-      "Cedar Nuance",
-      "Medium Sweet"
-    ],
-    "description": "A special edition of Hinotori brewed for Torishiki, the Meguro yakitori institution, and built as a pairing sake for the counter. Aramasa rebuilt the rich, sweet kijoshu around bottle secondary fermentation, trapping fine yeast-derived CO2 and disgorging the lees away for a clear, crisp sparkle that cuts through the kijoshu sweetness, while a portion rested in wooden barrels adds a gentle cedar nuance over the honeyed fruit.",
-    "pairings": "Yakitori with tare or shio, grilled chicken, Japanese cuisine"
   },
   {
     "slug": "aramasa-nirugame-80",
