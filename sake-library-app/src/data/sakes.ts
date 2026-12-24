@@ -38,7 +38,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-11-21"
       }
     ],
-    "image": "/sake-library/bottles/abe-black-junmai.jpg",
+    "image": "/sake-library/bottles/abe-black-junmai.svg",
     "rice": "Niigata-grown Sake Rice",
     "polishingRatio": "60%",
     "abv": "15%",
@@ -66,7 +66,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-09-05"
       }
     ],
-    "image": "/sake-library/bottles/abe-natsuzake-2025.jpg",
+    "image": "/sake-library/bottles/abe-natsuzake-2025.svg",
     "rice": "Niigata Sake Rice (Tank #2)",
     "polishingRatio": "60%",
     "abv": "14%",
@@ -94,7 +94,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-08"
       }
     ],
-    "image": "/sake-library/bottles/akabu-genten-kaiki.jpg",
+    "image": "/sake-library/bottles/akabu-genten-kaiki.svg",
     "rice": "Iwate Yuinochi / Ginotome",
     "polishingRatio": "50%",
     "abv": "14%",
@@ -122,7 +122,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-05-29"
       }
     ],
-    "image": "/sake-library/bottles/akabu-junmai-daiginjo.jpg",
+    "image": "/sake-library/bottles/akabu-junmai-daiginjo.svg",
     "rice": "Iwate Yuinochi",
     "polishingRatio": "40%",
     "abv": "15%",
@@ -150,7 +150,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-24"
       }
     ],
-    "image": "/sake-library/bottles/akabu-nakatsuka-junmai-daiginjo.jpg",
+    "image": "/sake-library/bottles/akabu-nakatsuka-junmai-daiginjo.svg",
     "rice": "Iwate Yuinochi",
     "polishingRatio": "45%",
     "abv": "15%",
@@ -178,7 +178,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-28"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-akane-kujaku-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-akane-kujaku-2024.svg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "60%",
     "abv": "13%",
@@ -206,7 +206,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-28"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-colors-cosmos-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-colors-cosmos-2024.svg",
     "rice": "Kairyo Shinko (改良信交)",
     "polishingRatio": "55%",
     "abv": "13%",
@@ -234,7 +234,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-28"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-colors-earth-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-colors-earth-2024.svg",
     "rice": "Kame no O (亀の尾)",
     "polishingRatio": "50%",
     "abv": "13%",
@@ -262,7 +262,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-04-23"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-colors-ecru-2023.jpg",
+    "image": "/sake-library/bottles/aramasa-colors-ecru-2023.svg",
     "rice": "Rikuu 132 (陸羽一三二號)",
     "polishingRatio": "55%",
     "abv": "13%",
@@ -290,7 +290,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-09-05"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-colors-ecru-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-colors-ecru-2024.svg",
     "rice": "Rikuu 132 (陸羽一三二號)",
     "polishingRatio": "55%",
     "abv": "13%",
@@ -318,7 +318,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-10"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-colors-tangerine.jpg",
+    "image": "/sake-library/bottles/aramasa-colors-tangerine.svg",
     "rice": "Gin no Sei (銀の精)",
     "polishingRatio": "50%",
     "abv": "13%",
@@ -346,7 +346,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-09-05"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-colors-viridian-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-colors-viridian-2024.svg",
     "rice": "Misato Nishiki (美郷錦)",
     "polishingRatio": "50%",
     "abv": "13%",
@@ -374,7 +374,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-23"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-viridian-imadeya-2021.jpg",
+    "image": "/sake-library/bottles/aramasa-viridian-imadeya-2021.svg",
     "rice": "Misato Nishiki",
     "polishingRatio": "50%",
     "abv": "13%",
@@ -402,7 +402,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-28"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-gennotori-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-gennotori-2024.svg",
     "rice": "Unpolished Akita Brown Rice (玄米)",
     "polishingRatio": "Unpolished Mash",
     "abv": "13%",
@@ -430,7 +430,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-27"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-hinokotori-spark-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-hinokotori-spark-2024.svg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "60%",
     "abv": "8%",
@@ -458,7 +458,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-hinotori-oak-tachibana.jpg",
+    "image": "/sake-library/bottles/aramasa-hinotori-oak-tachibana.svg",
     "rice": "Miyama Nishiki",
     "polishingRatio": "60%",
     "abv": "13%",
@@ -514,7 +514,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-09-05"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-karura-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-karura-2024.svg",
     "rice": "Akita Sake Rice (Rhizopus Mold)",
     "polishingRatio": "60%",
     "abv": "13%",
@@ -542,7 +542,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-28"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-murasaki-yatagarasu-eureka.jpg",
+    "image": "/sake-library/bottles/aramasa-murasaki-yatagarasu-eureka.svg",
     "rice": "Purple-Black Rice",
     "polishingRatio": "Fukurozuri Drip-Pressed",
     "abv": "13%",
@@ -570,7 +570,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-nirugame-tachibana.jpg",
+    "image": "/sake-library/bottles/aramasa-nirugame-tachibana.svg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "88%",
     "abv": "13%",
@@ -598,7 +598,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-no6-a-type-2025.jpg",
+    "image": "/sake-library/bottles/aramasa-no6-a-type-2025.svg",
     "rice": "Kairyo Shinko",
     "polishingRatio": "55%",
     "abv": "13%",
@@ -626,7 +626,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-28"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-no6-s-type-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-no6-s-type-2024.svg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "45%",
     "abv": "13%",
@@ -654,7 +654,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-no6-x-type-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-no6-x-type-2024.svg",
     "rice": "Akita-grown Sake Rice",
     "polishingRatio": "35%",
     "abv": "13%",
@@ -682,7 +682,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-10"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-no6-x-type-2025.jpg",
+    "image": "/sake-library/bottles/aramasa-no6-x-type-2025.svg",
     "rice": "Akita-grown Sake Rice",
     "polishingRatio": "35%",
     "abv": "13%",
@@ -710,7 +710,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-amagaeru-spark.jpg",
+    "image": "/sake-library/bottles/aramasa-amagaeru-spark.svg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "60%",
     "abv": "9%",
@@ -738,7 +738,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-10"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-amaneko-2025.jpg",
+    "image": "/sake-library/bottles/aramasa-amaneko-2025.svg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "60%",
     "abv": "13%",
@@ -766,7 +766,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-amaneko-spark.jpg",
+    "image": "/sake-library/bottles/aramasa-amaneko-spark.svg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "60%",
     "abv": "12%",
@@ -794,7 +794,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-10"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-hinotori-2024.jpg",
+    "image": "/sake-library/bottles/aramasa-hinotori-2024.svg",
     "rice": "Miyama Nishiki",
     "polishingRatio": "60%",
     "abv": "13%",
@@ -822,7 +822,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-nirugame-80.jpg",
+    "image": "/sake-library/bottles/aramasa-nirugame-80.svg",
     "rice": "Akita Sake Rice",
     "polishingRatio": "80%",
     "abv": "13%",
@@ -850,7 +850,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-10"
       }
     ],
-    "image": "/sake-library/bottles/aramasa-akita-sake-komachi.jpg",
+    "image": "/sake-library/bottles/aramasa-akita-sake-komachi.svg",
     "rice": "Akita Sake Komachi",
     "polishingRatio": "55%",
     "abv": "13%",
@@ -878,7 +878,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-23"
       }
     ],
-    "image": "/sake-library/bottles/fukuumi-yamadanishiki-hiire.jpg",
+    "image": "/sake-library/bottles/fukuumi-yamadanishiki-hiire.svg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "Unclassified",
     "abv": "14%",
@@ -906,7 +906,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-04-04"
       }
     ],
-    "image": "/sake-library/bottles/kangiku-ruri-lapis-lazuli.jpg",
+    "image": "/sake-library/bottles/kangiku-ruri-lapis-lazuli.svg",
     "rice": "Chiba Gohyakumangoku",
     "polishingRatio": "50%",
     "abv": "15%",
@@ -934,7 +934,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/harukasumi-chestnut-red.jpg",
+    "image": "/sake-library/bottles/harukasumi-chestnut-red.svg",
     "rice": "Misato Nishiki",
     "polishingRatio": "55%",
     "abv": "16%",
@@ -962,7 +962,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-23"
       }
     ],
-    "image": "/sake-library/bottles/hidakami-nakadori-hyotan.jpg",
+    "image": "/sake-library/bottles/hidakami-nakadori-hyotan.svg",
     "rice": "Hyogo Yamada Nishiki",
     "polishingRatio": "40%",
     "abv": "16%",
@@ -990,7 +990,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-24"
       }
     ],
-    "image": "/sake-library/bottles/hiran-hatena-2025.jpg",
+    "image": "/sake-library/bottles/hiran-hatena-2025.svg",
     "rice": "Undisclosed Mystery Spec",
     "polishingRatio": "Undisclosed",
     "abv": "14%",
@@ -1018,7 +1018,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/hououbiden-nikko-kimoto.jpg",
+    "image": "/sake-library/bottles/hououbiden-nikko-kimoto.svg",
     "rice": "Nikko Yumesasara",
     "polishingRatio": "55%",
     "abv": "16%",
@@ -1046,7 +1046,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-11-07"
       }
     ],
-    "image": "/sake-library/bottles/houraisen-ku.jpg",
+    "image": "/sake-library/bottles/houraisen-ku.svg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "40%",
     "abv": "15%",
@@ -1074,7 +1074,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-26"
       }
     ],
-    "image": "/sake-library/bottles/imayotsukasa-junmai-ginjo-aki.jpg",
+    "image": "/sake-library/bottles/imayotsukasa-junmai-ginjo-aki.svg",
     "rice": "Niigata Gohyakumangoku",
     "polishingRatio": "55%",
     "abv": "15%",
@@ -1102,7 +1102,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-24"
       }
     ],
-    "image": "/sake-library/bottles/jikon-hakutsuru-nishiki-hiire.jpg",
+    "image": "/sake-library/bottles/jikon-hakutsuru-nishiki-hiire.svg",
     "rice": "Hakutsuru Nishiki",
     "polishingRatio": "45%",
     "abv": "15.5%",
@@ -1130,7 +1130,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-05-26"
       }
     ],
-    "image": "/sake-library/bottles/jikon-nabari-junmai-daiginjo.jpg",
+    "image": "/sake-library/bottles/jikon-nabari-junmai-daiginjo.svg",
     "rice": "Nabari-grown Yamada Nishiki",
     "polishingRatio": "40%",
     "abv": "15.5%",
@@ -1158,7 +1158,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-09"
       }
     ],
-    "image": "/sake-library/bottles/jikon-tokuto-omachi.jpg",
+    "image": "/sake-library/bottles/jikon-tokuto-omachi.svg",
     "rice": "Special-Grade Okayama Omachi",
     "polishingRatio": "40%",
     "abv": "15.5%",
@@ -1186,7 +1186,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-27"
       }
     ],
-    "image": "/sake-library/bottles/jikon-asahi-hiire-2024.jpg",
+    "image": "/sake-library/bottles/jikon-asahi-hiire-2024.svg",
     "rice": "Okayama Asahi",
     "polishingRatio": "50%",
     "abv": "15.5%",
@@ -1214,7 +1214,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/jikon-hattan-nishiki-2025.jpg",
+    "image": "/sake-library/bottles/jikon-hattan-nishiki-2025.svg",
     "rice": "Hiroshima Hattan Nishiki",
     "polishingRatio": "55%",
     "abv": "15.5%",
@@ -1242,7 +1242,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-26"
       }
     ],
-    "image": "/sake-library/bottles/jikon-senbon-nishiki-hiire.jpg",
+    "image": "/sake-library/bottles/jikon-senbon-nishiki-hiire.svg",
     "rice": "Hiroshima Senbon Nishiki",
     "polishingRatio": "55%",
     "abv": "15.5%",
@@ -1270,7 +1270,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-11-21"
       }
     ],
-    "image": "/sake-library/bottles/jikon-tokubetsu-junmai-hiire.jpg",
+    "image": "/sake-library/bottles/jikon-tokubetsu-junmai-hiire.svg",
     "rice": "Gohyakumangoku / Yamada Nishiki",
     "polishingRatio": "60%",
     "abv": "15.5%",
@@ -1298,7 +1298,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-04"
       }
     ],
-    "image": "/sake-library/bottles/juyondai-nakadori-chogoku.jpg",
+    "image": "/sake-library/bottles/juyondai-nakadori-chogoku.svg",
     "rice": "Hyogo Special-A Yamada Nishiki",
     "polishingRatio": "35%",
     "abv": "15%",
@@ -1326,7 +1326,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-07-01"
       }
     ],
-    "image": "/sake-library/bottles/juyondai-ryu-no-otoshigo-daigokujo.jpg",
+    "image": "/sake-library/bottles/juyondai-ryu-no-otoshigo-daigokujo.svg",
     "rice": "Ryu no Otoshigo (龍の落とし子)",
     "polishingRatio": "35%",
     "abv": "15%",
@@ -1354,7 +1354,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/kakurei-junmai-ginjo-aiyama.jpg",
+    "image": "/sake-library/bottles/kakurei-junmai-ginjo-aiyama.svg",
     "rice": "Aiyama",
     "polishingRatio": "55%",
     "abv": "16%",
@@ -1382,7 +1382,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/kenshin-junmai-ginjo-yusuzumi.jpg",
+    "image": "/sake-library/bottles/kenshin-junmai-ginjo-yusuzumi.svg",
     "rice": "Gohyakumangoku / Koshiibuki",
     "polishingRatio": "55%",
     "abv": "15%",
@@ -1410,7 +1410,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-09-24"
       }
     ],
-    "image": "/sake-library/bottles/kokuryu-awa-hane.jpg",
+    "image": "/sake-library/bottles/kokuryu-awa-hane.svg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "50%",
     "abv": "14%",
@@ -1438,7 +1438,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-09-24"
       }
     ],
-    "image": "/sake-library/bottles/kokuryu-assemblage-ato.jpg",
+    "image": "/sake-library/bottles/kokuryu-assemblage-ato.svg",
     "rice": "Hyogo Yamada Nishiki",
     "polishingRatio": "Multi-vintage blend",
     "abv": "16%",
@@ -1466,7 +1466,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/mutsu-hassen-hojun-chokara.jpg",
+    "image": "/sake-library/bottles/mutsu-hassen-hojun-chokara.svg",
     "rice": "Aomori Hanafubuki / Masshigura",
     "polishingRatio": "60%–65%",
     "abv": "16%",
@@ -1494,7 +1494,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-08"
       }
     ],
-    "image": "/sake-library/bottles/nabeshima-classic-yoshikawa.jpg",
+    "image": "/sake-library/bottles/nabeshima-classic-yoshikawa.svg",
     "rice": "Special-A Yoshikawa Yamada Nishiki",
     "polishingRatio": "40%",
     "abv": "16%",
@@ -1522,7 +1522,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-08"
       }
     ],
-    "image": "/sake-library/bottles/nichinichi-yamadanishiki.jpg",
+    "image": "/sake-library/bottles/nichinichi-yamadanishiki.svg",
     "rice": "Tojo Yoneda Yamada Nishiki",
     "polishingRatio": "Undisclosed",
     "abv": "11%",
@@ -1550,7 +1550,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-23"
       }
     ],
-    "image": "/sake-library/bottles/noguchi-naohiko-yamahai-aiyama-2019.jpg",
+    "image": "/sake-library/bottles/noguchi-naohiko-yamahai-aiyama-2019.svg",
     "rice": "Hyogo Aiyama",
     "polishingRatio": "55%",
     "abv": "18%",
@@ -1578,7 +1578,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-26"
       }
     ],
-    "image": "/sake-library/bottles/sara-yoi-no-kaze.jpg",
+    "image": "/sake-library/bottles/sara-yoi-no-kaze.svg",
     "rice": "Domestic Sake Rice",
     "polishingRatio": "50%",
     "abv": "16%",
@@ -1606,7 +1606,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-02-07"
       }
     ],
-    "image": "/sake-library/bottles/seikyo-maboroshi-junmai-ginjo.jpg",
+    "image": "/sake-library/bottles/seikyo-maboroshi-junmai-ginjo.svg",
     "rice": "Hattan Nishiki / Yamada Nishiki",
     "polishingRatio": "55%",
     "abv": "15%",
@@ -1634,7 +1634,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-09"
       }
     ],
-    "image": "/sake-library/bottles/senkin-unkaku.jpg",
+    "image": "/sake-library/bottles/senkin-unkaku.svg",
     "rice": "Domaine Sakura Yamada Nishiki",
     "polishingRatio": "35%–50% Assemblage",
     "abv": "15%",
@@ -1662,7 +1662,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-26"
       }
     ],
-    "image": "/sake-library/bottles/sharaku-junmai-ginjo-sakemirai.jpg",
+    "image": "/sake-library/bottles/sharaku-junmai-ginjo-sakemirai.svg",
     "rice": "Sakemirai (酒未来)",
     "polishingRatio": "50%",
     "abv": "16%",
@@ -1690,7 +1690,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-26"
       }
     ],
-    "image": "/sake-library/bottles/tenbi-tokubetsu-junmai-lite.jpg",
+    "image": "/sake-library/bottles/tenbi-tokubetsu-junmai-lite.svg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "60%",
     "abv": "13%",
@@ -1718,7 +1718,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-27"
       }
     ],
-    "image": "/sake-library/bottles/tenbu-junmai-daiginjo.jpg",
+    "image": "/sake-library/bottles/tenbu-junmai-daiginjo.svg",
     "rice": "Tojo Shobudani Yamada Nishiki",
     "polishingRatio": "35%",
     "abv": "15%",
@@ -1746,7 +1746,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/ubusuna-koko.jpg",
+    "image": "/sake-library/bottles/ubusuna-koko.svg",
     "rice": "Heirloom Higo Koko (肥後香子)",
     "polishingRatio": "Unclassified (Natural)",
     "abv": "13%",
@@ -1774,7 +1774,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-26"
       }
     ],
-    "image": "/sake-library/bottles/zaku-miyabi-no-tomo-nakadori.jpg",
+    "image": "/sake-library/bottles/zaku-miyabi-no-tomo-nakadori.svg",
     "rice": "Yamada Nishiki",
     "polishingRatio": "50%",
     "abv": "16%",
@@ -1802,7 +1802,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2026-08-03"
       }
     ],
-    "image": "/sake-library/bottles/zaku-omachi-55-2026.jpg",
+    "image": "/sake-library/bottles/zaku-omachi-55-2026.svg",
     "rice": "Okayama Omachi",
     "polishingRatio": "55%",
     "abv": "15%",
@@ -1830,7 +1830,7 @@ export const SAKES: SakeEntry[] = [
         "date": "2025-08-24"
       }
     ],
-    "image": "/sake-library/bottles/zankyo-super-7-2024.jpg",
+    "image": "/sake-library/bottles/zankyo-super-7-2024.svg",
     "rice": "Miyagi Kura no Hana",
     "polishingRatio": "7%",
     "abv": "16%",
