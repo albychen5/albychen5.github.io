@@ -1,0 +1,5 @@
+.DS_Store
+sake-library-app/node_modules/
+sake-library-app/.next/
+sake-library-app/out/
+sake-library-app/tsconfig.tsbuildinfo
