@@ -6,27 +6,53 @@
   <title>Tokyo Sake Guide — Albert Chen</title>
   <style>
     @import url('https://rsms.me/inter/inter.css');
-    html { font-family: 'Inter', sans-serif; color: #26292b; line-height: 1.65; }
+    :root {
+      --background: #ffffff;
+      --foreground: #121619;
+      --muted-foreground: #5c6670;
+      --border: #e5e8eb;
+      --accent: #8f5663;
+      --accent-hover: #6e3f4a;
+      --ring: #a1adb8;
+    }
+    html {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      color: var(--foreground);
+      background-color: var(--background);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    @supports (font-variation-settings: normal) {
+      html {
+        font-family: 'Inter var', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      }
+    }
     body { margin: 0; }
-    a { text-decoration: none; color: #B5838D; }
-    h1 { font-weight: 800; font-size: 2.2em; line-height: 1.1; margin: 0 0 8px; }
-    .sub { font-weight: 300; margin: 0 0 8px; }
-    h2 { font-weight: 800; font-size: 1.4em; margin: 2.2em 0 0.6em; }
-    h3 { font-weight: 700; font-size: 1.1em; margin: 1.6em 0 0.4em; }
-    p { font-weight: 300; margin: 0.4em 0; }
-    .venue { margin: 0 0 1.8em; }
-    .venue-name { margin-bottom: 0.1em; }
-    .type { font-weight: 400; color: #6b7178; margin: 0; }
-    .sake { font-weight: 400; color: #B5838D; margin: 0.1em 0 0.4em; }
-    .venue ul { margin: 0.3em 0 0; padding-left: 1.2em; }
-    .venue li { font-weight: 300; margin: 0.15em 0; }
+    a { text-decoration: none; color: var(--accent); transition: color 120ms ease; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+    h1 { font-weight: 700; font-size: 1.875rem; letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 8px; color: var(--foreground); }
+    .sub { font-size: 0.9375rem; font-weight: 400; color: var(--muted-foreground); margin: 0 0 24px; }
+    h2 { font-weight: 600; font-size: 1.25rem; letter-spacing: -0.015em; margin: 2em 0 0.6em; }
+    h3 { font-weight: 600; font-size: 1rem; line-height: 1.4; margin: 0 0 0.25rem; font-variant-numeric: tabular-nums; }
+    p { font-weight: 400; margin: 0.35em 0; }
+    .venue { padding: 1.25rem 0; border-top: 1px solid var(--border); }
+    .venue-name { margin-bottom: 0.2rem; }
+    .type { font-size: 0.8125rem; font-weight: 500; color: var(--muted-foreground); margin: 0; }
+    .sake { font-size: 0.875rem; font-weight: 500; color: var(--accent); margin: 0.2rem 0 0.5rem; }
+    .venue ul { margin: 0.35rem 0 0; padding-left: 1.15rem; }
+    .venue li { font-size: 0.9125rem; font-weight: 400; color: #2a3036; margin: 0.22rem 0; }
     .item { margin: 0.8em 0; }
     .more { margin-top: 3em; font-weight: 400; }
-    .top-nav { max-width: 1440px; margin: 0 auto; padding: 32px 20px 0; line-height: 16px; }
+    .top-nav { max-width: 1440px; margin: 0 auto; padding: 24px 20px 0; line-height: 16px; }
     @media (min-width: 640px) { .top-nav { padding-left: 32px; padding-right: 32px; } }
-    .top-nav a { font-size: 12px; line-height: 16px; font-weight: 400; color: #B5838D; text-decoration: none; display: inline-block; transition: opacity 0.15s ease; }
-    .top-nav a:hover { opacity: 0.75; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
+    .top-nav a { font-size: 12px; line-height: 16px; font-weight: 450; color: var(--accent); text-decoration: none; display: inline-block; transition: color 120ms ease; }
+    .top-nav a:hover { color: var(--accent-hover); text-decoration: none; }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 20px 20px 72px; }
+    @media (prefers-reduced-motion: reduce) {
+      a, .top-nav a { transition: none; }
+    }
   </style>
 </head>
 <body>

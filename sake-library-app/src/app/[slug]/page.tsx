@@ -40,24 +40,24 @@ export default async function SakeDetailPage({
   }
 
   return (
-    <div className="min-h-screen bg-white overflow-x-hidden">
+    <div className="min-h-screen bg-background overflow-x-hidden">
       <PdpSwipeController slug={sake.slug} />
 
       {/* Top navigation matching Sake Library & Tokyo Sake Guide placement, no bottom border */}
-      <header className="bg-white">
-        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 pt-8 pb-5 leading-4">
+      <header className="bg-background">
+        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 pt-6 pb-4 leading-4">
           <PdpBackButton slug={sake.slug} />
         </div>
       </header>
 
-      {/* Kith-structured 2-column detail view: Enlarged bottle on left, details on right */}
+      {/* Kith-structured 2-column detail view: Enlarged bottle on left, Mist-styled details on right */}
       <main
         id="pdp-main"
-        className="mx-auto max-w-[1360px] px-5 sm:px-8 py-8 lg:py-12 will-change-transform"
+        className="mx-auto max-w-[1320px] px-5 sm:px-8 py-6 lg:py-10 will-change-transform"
       >
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-start">
           {/* Left column: Enlarged flat bottle with FLIP grow/shrink animation */}
-          <div className="lg:col-span-7 lg:sticky lg:top-10 flex items-center justify-center bg-white py-4 sm:py-6">
+          <div className="lg:col-span-7 lg:sticky lg:top-8 flex items-center justify-center bg-background py-2 sm:py-4">
             <AnimatedDetailBottle
               slug={sake.slug}
               src={sake.image}
@@ -66,106 +66,106 @@ export default async function SakeDetailPage({
           </div>
 
           {/* Right column: Plain text producer + title + ordered specs + Description */}
-          <div id="sake-detail-info" className="lg:col-span-5 lg:pt-4">
+          <div id="sake-detail-info" className="lg:col-span-5 lg:pt-2">
             <div className="flex flex-wrap items-center gap-2 text-xs">
-              <span className="font-medium uppercase tracking-wider text-[#B5838D]">
+              <span className="font-semibold uppercase tracking-[0.06em] text-[var(--brand)]">
                 {sake.producer}
               </span>
-              <span className="text-[#d4d4d4]">&middot;</span>
-              <span className="font-light text-[#6b7178]">
+              <span className="text-border">&middot;</span>
+              <span className="font-normal text-muted-foreground">
                 {sake.producerJa}
               </span>
             </div>
 
-            <h1 className="mt-2 text-2xl sm:text-[1.9rem] font-extrabold tracking-tight leading-tight text-[#26292b]">
+            <h1 className="mt-1.5 text-[1.5rem] sm:text-[1.75rem] font-bold tracking-[-0.025em] leading-tight text-foreground">
               {sake.name}
             </h1>
-            <p className="mt-1 text-sm font-light text-[#6b7178]">
+            <p className="mt-1 text-sm font-normal text-muted-foreground">
               {sake.japaneseName}
             </p>
 
-            <Separator className="my-7 bg-[#ececec]" />
+            <Separator className="my-6 bg-border" />
 
             {/* Ordered details list: Classification -> Region; Rice Variety -> Polishing; Drink Date -> ABV */}
-            <dl className="grid grid-cols-2 gap-x-6 gap-y-4 text-xs">
+            <dl className="grid grid-cols-2 gap-x-6 gap-y-4">
               <div>
-                <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.05em] text-muted-foreground">
                   Classification
                 </dt>
-                <dd className="mt-1 text-[13px] font-normal text-[#26292b]">
+                <dd className="mt-1 text-[13px] font-medium text-foreground">
                   {sake.sakeType}
                 </dd>
               </div>
 
               <div>
-                <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.05em] text-muted-foreground">
                   Region
                 </dt>
-                <dd className="mt-1 text-[13px] font-normal text-[#26292b]">
+                <dd className="mt-1 text-[13px] font-medium text-foreground">
                   {sake.prefecture} Prefecture, {sake.region}
                 </dd>
               </div>
 
               <div>
-                <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.05em] text-muted-foreground">
                   Rice Variety
                 </dt>
-                <dd className="mt-1 text-[13px] font-light text-[#26292b]">
+                <dd className="mt-1 text-[13px] font-normal text-foreground">
                   {sake.rice}
                 </dd>
               </div>
 
               <div>
-                <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.05em] text-muted-foreground">
                   Polishing
                 </dt>
-                <dd className="mt-1 text-[13px] font-light text-[#26292b]">
+                <dd className="mt-1 text-[13px] font-normal tabular-nums text-foreground">
                   {sake.polishingRatio}
                 </dd>
               </div>
 
               <div>
-                <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.05em] text-muted-foreground">
                   {sake.drinkDates.length > 1 ? "Drink Dates" : "Drink Date"}
                 </dt>
-                <dd className="mt-1 text-[13px] font-normal text-[#26292b]">
+                <dd className="mt-1 text-[13px] font-medium tabular-nums text-foreground">
                   {sake.drinkDates.map((d) => d.label).join(", ")}
                 </dd>
               </div>
 
               <div>
-                <dt className="font-normal uppercase tracking-wider text-[10.5px] text-[#6b7178]">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.05em] text-muted-foreground">
                   ABV
                 </dt>
-                <dd className="mt-1 text-[13px] font-light text-[#26292b]">
+                <dd className="mt-1 text-[13px] font-normal tabular-nums text-foreground">
                   {sake.abv}
                 </dd>
               </div>
             </dl>
 
-            <Separator className="my-7 bg-[#ececec]" />
+            <Separator className="my-6 bg-border" />
 
             {/* Description */}
             <div>
-              <h2 className="text-xs font-semibold uppercase tracking-wider text-[#26292b]">
+              <h2 className="text-[11px] font-semibold uppercase tracking-[0.06em] text-foreground">
                 Description
               </h2>
-              <p className="mt-3 text-[14.5px] font-light leading-[1.75] text-[#26292b]/90">
+              <p className="mt-2.5 text-sm font-normal leading-[1.7] text-foreground/90">
                 {sake.description}
               </p>
-              <p className="mt-3.5 text-xs font-light text-[#6b7178]">
+              <p className="mt-3 text-xs font-medium text-muted-foreground">
                 {sake.flavorTags.join(" · ")}
               </p>
             </div>
 
-            <Separator className="my-7 bg-[#ececec]" />
+            <Separator className="my-6 bg-border" />
 
             {/* Pairing notes */}
             <div>
-              <h2 className="text-xs font-semibold uppercase tracking-wider text-[#26292b]">
+              <h2 className="text-[11px] font-semibold uppercase tracking-[0.06em] text-foreground">
                 Pairing Notes
               </h2>
-              <p className="mt-2 text-[13.5px] font-light leading-relaxed text-[#6b7178]">
+              <p className="mt-2 text-[13.5px] font-normal leading-relaxed text-muted-foreground">
                 {sake.pairings}
               </p>
             </div>

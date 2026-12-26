@@ -11,6 +11,13 @@ import {
   getGridState,
 } from "@/lib/bottle-transition";
 
+function prefersReducedMotion(): boolean {
+  return (
+    typeof window !== "undefined" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
+}
+
 export function PdpBackButton({ slug }: { slug: string }) {
   const router = useRouter();
 
@@ -37,7 +44,7 @@ export function PdpBackButton({ slug }: { slug: string }) {
     <a
       href="/sake-library/"
       onClick={handleBack}
-      className="inline-block text-xs leading-4 font-normal text-[#B5838D] hover:opacity-75 transition-opacity cursor-pointer"
+      className="inline-block text-xs leading-4 font-[450] text-[var(--brand)] hover:text-[var(--brand-hover)] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
     >
       &larr; Back
     </a>
@@ -60,7 +67,7 @@ export function PdpSwipeController({ slug }: { slug: string }) {
     return { prevSlug, nextSlug, count: list.length };
   }, [slug]);
 
-  // Prefetch neighbors so arrow-key swipes feel instant
+  // Prefetch neighbors so arrow-key swipes feel immediate
   React.useEffect(() => {
     const { prevSlug, nextSlug, count } = getNeighbors();
     if (count > 1) {
@@ -72,17 +79,19 @@ export function PdpSwipeController({ slug }: { slug: string }) {
   // Incoming swipe animation when arriving via ArrowLeft / ArrowRight
   React.useLayoutEffect(() => {
     const swipe = consumeSwipeTransition(slug);
-    const main = document.getElementById("pdp-main");
-    if (!swipe || !main) return;
+    if (!swipe || prefersReducedMotion()) return;
 
-    const startX = swipe.direction === "next" ? 72 : -72;
+    const main = document.getElementById("pdp-main");
+    if (!main) return;
+
+    const startX = swipe.direction === "next" ? 56 : -56;
     main.animate(
       [
         { opacity: 0, transform: `translateX(${startX}px)` },
         { opacity: 1, transform: "translateX(0px)" },
       ],
       {
-        duration: 340,
+        duration: 240,
         easing: "cubic-bezier(0.22, 1, 0.36, 1)",
         fill: "both",
       }
@@ -114,8 +123,13 @@ export function PdpSwipeController({ slug }: { slug: string }) {
       const direction: "next" | "prev" =
         e.key === "ArrowRight" ? "next" : "prev";
       const targetSlug = direction === "next" ? nextSlug : prevSlug;
-      const exitX = direction === "next" ? -64 : 64;
 
+      if (prefersReducedMotion()) {
+        router.push(`/${targetSlug}/`, { scroll: false });
+        return;
+      }
+
+      const exitX = direction === "next" ? -48 : 48;
       setSwipeTransition({ direction, targetSlug });
 
       const main = document.getElementById("pdp-main");
@@ -126,7 +140,7 @@ export function PdpSwipeController({ slug }: { slug: string }) {
             { opacity: 0, transform: `translateX(${exitX}px)` },
           ],
           {
-            duration: 160,
+            duration: 130,
             easing: "cubic-bezier(0.4, 0, 1, 1)",
             fill: "forwards",
           }
@@ -160,7 +174,7 @@ export function AnimatedDetailBottle({
   React.useLayoutEffect(() => {
     const from = consumeBottleOpenTransition(slug);
     const el = frameRef.current;
-    if (!from || !el) return;
+    if (!from || !el || prefersReducedMotion()) return;
 
     const to = el.getBoundingClientRect();
     if (to.width === 0 || to.height === 0) return;
@@ -180,7 +194,7 @@ export function AnimatedDetailBottle({
         },
       ],
       {
-        duration: 500,
+        duration: 360,
         easing: "cubic-bezier(0.22, 1, 0.36, 1)",
         fill: "both",
       }
@@ -190,12 +204,12 @@ export function AnimatedDetailBottle({
     if (detailsCol) {
       detailsCol.animate(
         [
-          { opacity: 0, transform: "translateY(10px)" },
+          { opacity: 0, transform: "translateY(6px)" },
           { opacity: 1, transform: "translateY(0px)" },
         ],
         {
-          duration: 400,
-          delay: 90,
+          duration: 280,
+          delay: 60,
           easing: "cubic-bezier(0.22, 1, 0.36, 1)",
           fill: "both",
         }
@@ -207,7 +221,7 @@ export function AnimatedDetailBottle({
     <div
       id="pdp-bottle-frame"
       ref={frameRef}
-      className="relative z-30 w-full max-w-[480px] aspect-[3/4] bg-white flex items-center justify-center will-change-transform origin-center"
+      className="relative z-30 w-full max-w-[460px] aspect-[3/4] bg-background flex items-center justify-center will-change-transform origin-center"
     >
       <img
         src={src}

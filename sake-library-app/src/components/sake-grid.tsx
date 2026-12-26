@@ -60,6 +60,11 @@ export function SakeGrid() {
     if (returnRect && saved) {
       window.scrollTo({ top: saved.scrollY, behavior: "instant" });
 
+      const prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+      if (prefersReducedMotion) return;
+
       const targetEl = document.querySelector<HTMLElement>(
         `[data-bottle-frame="${returnRect.slug}"]`
       );
@@ -81,7 +86,7 @@ export function SakeGrid() {
               { transform: "translate(0px, 0px) scale(1, 1)" },
             ],
             {
-              duration: 480,
+              duration: 340,
               easing: "cubic-bezier(0.22, 1, 0.36, 1)",
               fill: "both",
             }
@@ -181,30 +186,30 @@ export function SakeGrid() {
   };
 
   return (
-    <div className="min-h-screen bg-white flex flex-col">
-      {/* Top navigation matching Tokyo Sake Guide exact placement & size */}
-      <div className="w-full max-w-[1440px] mx-auto px-5 sm:px-8 pt-8 leading-4">
+    <div className="min-h-screen bg-background flex flex-col">
+      {/* Top navigation matching Tokyo Sake Guide exact placement & 12px size */}
+      <div className="w-full max-w-[1440px] mx-auto px-5 sm:px-8 pt-6 leading-4">
         <a
           href="/"
-          className="inline-block text-xs leading-4 font-normal text-[#B5838D] hover:opacity-75 transition-opacity"
+          className="inline-block text-xs leading-4 font-[450] text-[var(--brand)] hover:text-[var(--brand-hover)] transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
         >
           &larr; Back
         </a>
       </div>
 
-      {/* Centered header + single-row non-wrapping filters */}
-      <header className="border-b border-[#ececec] bg-white">
-        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 pt-3 pb-7">
-          <h1 className="text-center text-[2rem] sm:text-[2.35rem] font-extrabold tracking-tight leading-none text-[#26292b]">
+      {/* Compact centered header + Lyra square-corner single-row filters (2x2 on narrow mobile, single row >= 640px) */}
+      <header className="border-b border-border bg-background">
+        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 pt-2 pb-5">
+          <h1 className="text-center text-[1.75rem] sm:text-[2rem] font-bold tracking-[-0.025em] leading-tight text-foreground">
             abc sake library
           </h1>
 
-          <div className="mt-7 flex flex-nowrap items-center justify-start md:justify-center gap-2.5 overflow-x-auto pb-1">
-            <div className="relative w-44 sm:w-52 shrink-0">
-              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#6b7178]/70" />
+          <div className="mt-5 grid grid-cols-2 gap-2 sm:flex sm:flex-nowrap sm:items-center sm:justify-center sm:gap-2">
+            <div className="relative w-full sm:w-40 md:w-48 shrink-0">
+              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-muted-foreground" />
               <Input
                 type="search"
-                placeholder="Search bottle, rice..."
+                placeholder="Search sakes..."
                 value={query}
                 onChange={(e) => {
                   const val = e.target.value;
@@ -216,7 +221,7 @@ export function SakeGrid() {
               />
             </div>
 
-            <div className="w-44 sm:w-48 shrink-0">
+            <div className="w-full sm:w-40 md:w-44 shrink-0">
               <Select
                 value={producer}
                 onValueChange={(val) => {
@@ -240,7 +245,7 @@ export function SakeGrid() {
               </Select>
             </div>
 
-            <div className="w-36 sm:w-40 shrink-0">
+            <div className="w-full sm:w-32 md:w-36 shrink-0">
               <Select
                 value={region}
                 onValueChange={(val) => {
@@ -264,7 +269,7 @@ export function SakeGrid() {
               </Select>
             </div>
 
-            <div className="w-40 sm:w-44 shrink-0">
+            <div className="w-full sm:w-36 md:w-40 shrink-0">
               <Select
                 value={sakeType}
                 onValueChange={(val) => {
@@ -291,9 +296,9 @@ export function SakeGrid() {
             {hasActiveFilters && (
               <Button
                 variant="ghost"
-                size="sm"
+                size="default"
                 onClick={clearAll}
-                className="shrink-0 text-xs text-[#B5838D] hover:text-[#8d5d67] hover:bg-[#B5838D]/10 px-2.5 h-9"
+                className="col-span-2 sm:col-span-1 shrink-0 text-xs text-[var(--brand)] hover:text-[var(--brand-hover)] hover:bg-muted px-2.5"
               >
                 <X className="h-3.5 w-3.5" />
                 Reset
@@ -304,23 +309,23 @@ export function SakeGrid() {
       </header>
 
       {/* Flat white bottle collection grid */}
-      <main className="flex-1 mx-auto w-full max-w-[1440px] px-4 sm:px-8 pt-10 pb-10">
+      <main className="flex-1 mx-auto w-full max-w-[1440px] px-4 sm:px-8 pt-8 pb-8">
         {filtered.length === 0 ? (
-          <div className="flex flex-col items-center justify-center py-28 text-center">
-            <p className="text-sm font-light text-[#6b7178]">
+          <div className="flex flex-col items-center justify-center py-24 text-center">
+            <p className="text-sm text-muted-foreground">
               No bottles match the current filters.
             </p>
             <Button
               variant="outline"
-              size="sm"
+              size="default"
               onClick={clearAll}
-              className="mt-4 text-xs"
+              className="mt-4"
             >
               Clear all filters
             </Button>
           </div>
         ) : (
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-x-4 gap-y-7 sm:gap-x-6 sm:gap-y-9">
             {filtered.map((sake) => (
               <BottleCard
                 key={sake.slug}
@@ -333,8 +338,8 @@ export function SakeGrid() {
       </main>
 
       {/* Bottom center bottle count */}
-      <footer className="pb-14 pt-4 text-center">
-        <p className="text-xs font-light tabular-nums text-[#6b7178]">
+      <footer className="pb-12 pt-3 text-center">
+        <p className="text-xs font-normal tabular-nums text-muted-foreground">
           {filtered.length === SAKES.length
             ? `${SAKES.length} bottles`
             : `${filtered.length} of ${SAKES.length} bottles`}
@@ -352,6 +357,7 @@ function BottleCard({
   filteredSlugs: string[];
 }) {
   const boxRef = React.useRef<HTMLDivElement | null>(null);
+  const latestDate = sake.drinkDates[sake.drinkDates.length - 1].label;
 
   const handleClick = () => {
     const el = boxRef.current;
@@ -376,47 +382,44 @@ function BottleCard({
     <Link
       href={`/${sake.slug}/`}
       onClick={handleClick}
-      className="group relative block bg-white focus:outline-none focus-visible:ring-1 focus-visible:ring-[#B5838D] rounded-sm"
+      className="group relative block bg-background focus:outline-none focus-visible:ring-1 focus-visible:ring-ring"
     >
       <div
         ref={boxRef}
         data-bottle-frame={sake.slug}
-        className="relative aspect-[3/4] w-full overflow-hidden bg-white will-change-transform origin-center"
+        className="relative aspect-[3/4] w-full overflow-hidden bg-background will-change-transform origin-center"
       >
         <img
           src={sake.image}
           alt={sake.name}
           loading="lazy"
           decoding="async"
-          className="h-full w-full object-contain object-center transition-transform duration-300 ease-out group-hover:scale-[1.035]"
+          className="h-full w-full object-contain object-center transition-transform duration-200 ease-out motion-reduce:transition-none group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
         />
 
-        {/* Desktop hover reveal: full-image translucent black veil with softly faded edges + white caption */}
-        <div className="pointer-events-none hidden md:flex flex-col justify-end absolute inset-0 opacity-0 transition-opacity duration-200 ease-out group-hover:opacity-100 group-focus-visible:opacity-100">
-          {/* Slightly transparent black cover across entire tile with faded outer edges */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 sake-hover-veil"
-          />
-          <div className="relative z-10 px-4 pb-4 pt-6 translate-y-1 transition-transform duration-200 ease-out group-hover:translate-y-0 group-focus-visible:translate-y-0">
+        {/* Desktop hover reveal: full-tile translucent black veil with 6px faded edges */}
+        <div className="pointer-events-none hidden md:flex flex-col justify-end absolute inset-0 opacity-0 transition-opacity duration-150 ease-out motion-reduce:transition-none group-hover:opacity-100 group-focus-visible:opacity-100">
+          <div aria-hidden="true" className="absolute inset-0 sake-hover-veil" />
+          <div className="relative z-10 px-3.5 pb-3.5 pt-6 translate-y-0.5 transition-transform duration-150 ease-out motion-reduce:transition-none motion-reduce:translate-y-0 group-hover:translate-y-0 group-focus-visible:translate-y-0">
             <p className="text-[13px] font-semibold leading-snug text-white line-clamp-2 drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
               {sake.name}
             </p>
-            <div className="mt-0.5 flex items-baseline justify-between gap-2 text-[11.5px] text-white/85 font-light drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
+            <div className="mt-0.5 flex items-baseline justify-between gap-2 text-[11.5px] text-white/85 font-normal tabular-nums drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
               <span className="truncate">{sake.producer}</span>
-              <span className="shrink-0">{sake.drinkDates[sake.drinkDates.length - 1].label}</span>
+              <span className="shrink-0">{latestDate}</span>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="mt-2 px-1 md:hidden">
-        <p className="text-xs font-medium leading-snug text-[#26292b] line-clamp-1">
+      {/* Compact mobile caption */}
+      <div className="mt-1.5 px-0.5 md:hidden">
+        <p className="text-xs font-medium leading-snug text-foreground line-clamp-1">
           {sake.name}
         </p>
-        <div className="mt-0.5 flex items-baseline justify-between gap-1 text-[11px] font-light text-[#6b7178]">
+        <div className="mt-0.5 flex items-baseline justify-between gap-1 text-[11px] font-normal tabular-nums text-muted-foreground">
           <span className="truncate">{sake.producer}</span>
-          <span className="shrink-0">{sake.drinkDates[sake.drinkDates.length - 1].label}</span>
+          <span className="shrink-0">{latestDate}</span>
         </div>
       </div>
     </Link>
