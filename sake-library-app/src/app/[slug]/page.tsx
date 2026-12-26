@@ -129,7 +129,9 @@ export default async function SakeDetailPage({
                   {sake.drinkDates.length > 1 ? "Drink Dates" : "Drink Date"}
                 </dt>
                 <dd className="mt-1 text-[13px] font-medium tabular-nums text-foreground">
-                  {sake.drinkDates.map((d) => d.label).join(", ")}
+                  {sake.drinkDates
+                    .map((d) => (d.location ? `${d.label} · ${d.location}` : d.label))
+                    .join(", ")}
                 </dd>
               </div>
 
