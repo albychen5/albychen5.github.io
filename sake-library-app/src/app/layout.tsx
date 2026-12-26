@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "abc sake library — Albert Chen",
   description:
     "An interactive archive of sakes tasted across Japan and beyond — Albert Chen.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({
